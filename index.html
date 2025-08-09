@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>L’Oréal | Smart Routine & Product Advisor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css" />
+  <meta name="theme-color" content="#000000">
+</head>
+<body>
+  <div class="page">
+    <header class="site-header">
+      <div class="brand">
+        <span class="loreal-wordmark" aria-label="L’Oréal">L’ORÉAL</span>
+        <span class="subhead">Smart Routine & Product Advisor</span>
+      </div>
+    </header>
+
+    <main class="chat-wrap" id="app">
+      <div id="last-question" class="last-question" aria-live="polite"></div>
+
+      <div id="messages" class="messages" aria-live="polite" aria-label="Chat messages"></div>
+
+      <form id="chat-form" class="chat-form" autocomplete="off">
+        <input id="user-input" type="text" placeholder="Ask me about L’Oréal products..." required />
+        <button type="submit">Send</button>
+      </form>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2025 L’Oréal. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Contact Us</a></p>
+    </footer>
+  </div>
+  <script src="./script.js"></script>
+</body>
+</html>
